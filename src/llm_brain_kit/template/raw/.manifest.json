@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "schema_version": "brain-source-capture-manifest/v1",
+  "created": "{{today}}T00:00:00Z",
+  "updated": "{{today}}T00:00:00Z",
+  "sources": []
+}

@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "home",
+      "type": "file",
+      "file": "home.md",
+      "x": 0,
+      "y": 0,
+      "width": 420,
+      "height": 260
+    },
+    {
+      "id": "hot",
+      "type": "file",
+      "file": "hot.md",
+      "x": 460,
+      "y": 0,
+      "width": 420,
+      "height": 260
+    },
+    {
+      "id": "index",
+      "type": "file",
+      "file": "index.md",
+      "x": 920,
+      "y": 0,
+      "width": 420,
+      "height": 260
+    },
+    {
+      "id": "manifest",
+      "type": "file",
+      "file": "raw/.manifest.json",
+      "x": 460,
+      "y": 320,
+      "width": 420,
+      "height": 220
+    },
+    {
+      "id": "graph",
+      "type": "file",
+      "file": "graphify-out/GRAPH_REPORT.md",
+      "x": 920,
+      "y": 320,
+      "width": 420,
+      "height": 220
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "fromNode": "hot",
+      "toNode": "home"
+    },
+    {
+      "id": "e2",
+      "fromNode": "home",
+      "toNode": "index"
+    },
+    {
+      "id": "e3",
+      "fromNode": "manifest",
+      "toNode": "index"
+    },
+    {
+      "id": "e4",
+      "fromNode": "graph",
+      "toNode": "index"
+    }
+  ]
+}

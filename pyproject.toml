@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "brain"
+version = "0.2.0"
+description = "Installable command-line starter kit for an LLM-maintained Obsidian brain wiki with generated graph artifacts."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Daniel Finn" }]
+license = { text = "MIT" }
+keywords = ["llm", "obsidian", "wiki", "knowledge-graph", "second-brain", "graphify"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Documentation",
+  "Topic :: Utilities",
+]
+dependencies = []
+
+[project.optional-dependencies]
+graphify = ["graphifyy>=0.6.2"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+brain-kit = "llm_brain_kit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+llm_brain_kit = [
+  "template/**/*",
+  "template/.obsidian/*",
+  "template/raw/.manifest.json",
+  "skills/**/*",
+]

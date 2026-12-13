@@ -1,0 +1,27 @@
+# Obsidian Bases dashboard for brain health.
+views:
+  - type: table
+    name: Active projects
+    filters:
+      and:
+        - file.folder == 'projects'
+        - status != 'archived'
+    order:
+      - updated desc
+    columns:
+      - file.name
+      - status
+      - updated
+      - tags
+  - type: table
+    name: Recent analyses
+    filters:
+      and:
+        - file.folder == 'analyses'
+    order:
+      - updated desc
+    columns:
+      - file.name
+      - status
+      - updated
+      - tags

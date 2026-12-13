@@ -1,0 +1,36 @@
+# Local configuration for brain-kit.
+
+[vault]
+name = "{{vault_name}}"
+owner = "{{owner}}"
+agent_mode = "{{agent_mode}}"
+
+[privacy]
+public_export_enabled = false
+hard_private_enabled = true
+excluded_path_patterns = [
+  "hard-private",
+  ".env",
+  "secret",
+  "credential",
+  "token",
+  "tax",
+  "bank",
+  "financial",
+  "medical",
+  "legal",
+]
+
+[agent]
+approval_required_for = [
+  "delete",
+  "publish",
+  "sync",
+  "external-send",
+  "credential-change",
+]
+task_inbox = "operations/inbox"
+task_queue = "queue"
+receipts = "operations/receipts"
+status = "status"
+telemetry = "operations/telemetry"
