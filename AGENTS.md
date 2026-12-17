@@ -1,6 +1,6 @@
 # Repository Instructions
 
-This repo packages a public-safe starter kit for an LLM-maintained Obsidian brain wiki.
+Deliver a public-safe starter kit for an LLM-maintained Obsidian brain wiki. Match changes to a documented CLI or template outcome. Verify with `python -m unittest discover -s tests` as in CI. For scaffold changes, inspect a fresh disposable vault and exercise the affected commands. Correct failures and rerun the checks. Report any platform or integration left unverified.
 
 - Keep examples generic; do not copy private vault contents, credentials, telemetry, contact records, financial documents, tax records, or machine-specific paths.
 - Prefer deterministic local tooling over network calls.

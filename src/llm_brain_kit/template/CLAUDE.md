@@ -1,6 +1,6 @@
 # Brain Wiki Schema
 
-This is a personal knowledge base maintained by LLMs. The human curates sources and asks questions. The LLM writes, updates, and maintains wiki pages autonomously.
+Use canonical Markdown to answer questions and complete requested vault maintenance. Keep read-only work scoped to the answer. For edits, verify the page, links, index and log, run the applicable doctor and privacy checks, repair failures and report remaining gaps.
 
 ## Directory Structure
 

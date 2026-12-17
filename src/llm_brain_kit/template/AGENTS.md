@@ -87,6 +87,6 @@ Fix schema errors first, then improve links and stale pages.
 
 1. Read `hot.md`, then `index.md`, then `todo.md`.
 2. Check `operations/inbox/` and `queue/` for local tasks.
-3. Do the smallest useful wiki change.
+3. Complete the requested task, including all dependent page, index and log updates. Continue independent work if a source is unavailable.
 4. Write a receipt in `operations/receipts/` for meaningful work.
-5. Refresh `graphify-out/` after durable page changes.
+5. Run the lint and privacy checks above, correct failures and verify the saved Markdown. Refresh `graphify-out/` after durable page changes within the approved scope. Record any blocked check in the receipt.

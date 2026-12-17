@@ -10,11 +10,11 @@ Use this skill when Codex, Claude Code, or a Hermes-style agent is asked to work
 ## Loop
 
 1. Read `hot.md`, `index.md`, `todo.md`, and `operations/inbox/`.
-2. Pick the smallest actionable task.
+2. Match the request to the inbox and `queue/`. Resolve dependencies and finish the authorized task.
 3. Capture sources before synthesizing claims.
 4. Update durable wiki pages, `index.md`, and `log.md` when needed.
 5. Write a receipt in `operations/receipts/`.
-6. Verify with the smallest relevant checks.
+6. Read back the changed Markdown and links. Run the applicable doctor and privacy checks, fix errors, then verify again. Record outcomes and gaps in the receipt. Refresh the graph only for verified durable changes within the approved scope.
 
 ## Commands
 
